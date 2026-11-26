@@ -24,6 +24,8 @@ permalink: /index.html
 
 - [Режимы работы и «Штаб + Цех»](https://kos-company.github.io/kos-rules/work-guide.html)
 
+- [Голова и руки: как давать задания Codex](https://kos-company.github.io/kos-rules/guide/codex-tasks.html)
+
 
 
 ## Проекты
